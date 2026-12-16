@@ -183,7 +183,14 @@ export function chaseMessage(
   const od = overdueDays(inv, asOf);
   const { interest, total } = interestOwed(balance, due, data.settings.rate, asOf);
   const from = data.settings.businessName.trim();
-  const sign = from ? `\n\n— ${from}` : "";
+  const tone = data.settings.tone;
+  const toneLine =
+    tone === "polite" && stage.key !== "d30" && stage.key !== "d46"
+      ? "\n\nWe value our working relationship and hope this can be settled smoothly."
+      : tone === "firm" && stage.key !== "d-3"
+        ? "\n\nPlease treat this as urgent and respond today with the payment date."
+        : "";
+  const sign = `${toneLine}${from ? `\n\n— ${from}` : ""}`;
   const ref = `invoice ${inv.invoiceNo || "(no number)"} for ${inr(balance)}`;
   const dueStr = fmtDate(due);
 
