@@ -4,6 +4,14 @@
 
 Built for India micro businesses, freelancers, agencies, contractors and suppliers whose work is delivered but payment is stuck 30–90+ days. Core promise: *see every rupee stuck, chase it professionally, and be legally ready on day 46.*
 
+## Design
+
+Premium fintech UI, mobile-first: gradient money hero with count-up totals,
+floating pill navigation, client avatars with payment-score bars, severity
+pills, a visual chase ladder, bottom-sheet forms, dark-mode support and
+reduced-motion-safe micro-animations. The standalone build shares the exact
+same `App.tsx` / `theme.css`, so the GitHub copy always matches this design.
+
 ## Features (all free, no paywall)
 
 - **Dashboard** — total stuck, overdue now, due this week, recovered this month, aging buckets (not due / 1–15 / 16–45 / 46–90 / 90+ days) and today's chase list.
